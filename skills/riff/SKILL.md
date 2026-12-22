@@ -21,7 +21,7 @@ Consult [the vocabulary](references/words.md) when choosing or teaching a move. 
 
 - If “unique” is doing all the work, show two compact readings of the **same** material. For one, take away the most obvious use of AI and work from a detail that would otherwise go unused. Could this idea fit any collection by swapping nouns? If so, make it depend on something peculiar to this one.
 - If they already picked a word or a direction, follow it. Go beyond your list when another discipline offers a better operation. Borrow a practitioner's decision, like a film editor cutting the picture ahead of the sound.
-- If they want vocabulary or a prompt alone, meet that request directly. Offer the [offline wordbook](assets/wordbook.html) when browsing or composing prompts would help.
+- If they want vocabulary or a prompt alone, meet that request directly.
 
 ## Work at rough-cut scale
 
