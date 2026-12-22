@@ -1,6 +1,6 @@
 # prompts-and-skills
 
-Prompts and agent skills I wrote for my own work on AI personas and agent systems, shared under the MIT license.
+Prompts and agent skills I wrote for my own work on AI personas, agent systems, and creative projects, shared under the MIT license.
 
 A skill is a folder with a `SKILL.md` file that an agent loads when a task matches its description. The skills here follow the [Agent Skills](https://agentskills.io) format, so the same folder works in Claude Code, Codex, Cursor, and other agents that read it.
 
@@ -9,6 +9,7 @@ A skill is a folder with a `SKILL.md` file that an agent loads when a task match
 | Skill | What it does | Status |
 | --- | --- | --- |
 | [persona-tension-pairs](skills/persona-tension-pairs/SKILL.md) | Writes opposing traits into a persona prompt so that both hold, such as stubborn and open-minded. It turns each pair into a rule for when each side applies, plus test scenarios that check both sides. | Draft, not benchmarked |
+| [riff](skills/riff/SKILL.md) | Turns “make it unique” into a concrete change you can try on a rough draft. You can also take the first turn and ask for a constraint. | Draft, not benchmarked |
 
 ### persona-tension-pairs
 
@@ -17,6 +18,21 @@ Peter Thiel [told Tyler Cowen](https://conversationswithtyler.com/episodes/peter
 The skill treats the two traits as answers to different inputs. Stubbornness answers pressure and open-mindedness answers evidence, so the prompt tells the persona how to tell the two apart and what to do in each case. It also writes test scenarios for both sides, because a persona that always gives in and one that never does each pass half the tests.
 
 The papers behind it are listed in [references/evidence.md](skills/persona-tension-pairs/references/evidence.md), along with what they do not show. No study compares this kind of prompt against a plain adjective pair, and I have not benchmarked it myself, so run the test scenarios on your own model before relying on it.
+
+### riff
+
+I kept asking models to make things “unique.” Sometimes I wanted to see familiar material differently. Other times I wanted the model to leave me the part I was looking forward to making.
+
+Riff gives you [25 words and phrases](skills/riff/references/words.md) for those distinctions. Take an essay you've rewritten a dozen times. **Negative space** asks what a reader could infer from the sentences on either side of a cut. A **palimpsest** lets the old wording show through the new one, like “I hoped” under “I knew.”
+
+Try this with Riff installed.
+
+```text
+I saved every draft of one essay. Use negative space to give me
+one constraint. I want to write the opening myself.
+```
+
+You can also download [the wordbook](skills/riff/assets/wordbook.html) and open it locally in a browser. It works offline and lets you write, edit and compare prompts for any chat. The [research note](skills/riff/references/agency.md) explains why editing more tells us little on its own about enjoying the work.
 
 ## Prompts
 
@@ -30,11 +46,12 @@ With the [skills CLI](https://github.com/vercel-labs/skills):
 npx skills add muratcankoylan/prompts-and-skills
 ```
 
-Or copy a skill folder into your agent's skills directory:
+Or clone the repository and copy the folders you want into your agent's skills directory.
 
 ```bash
 git clone https://github.com/muratcankoylan/prompts-and-skills.git
 cp -R prompts-and-skills/skills/persona-tension-pairs ~/.claude/skills/
+cp -R prompts-and-skills/skills/riff ~/.claude/skills/
 ```
 
 | Agent | Personal skills | Project skills |
