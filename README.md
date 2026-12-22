@@ -21,6 +21,8 @@ The papers behind it are listed in [references/evidence.md](skills/persona-tensi
 
 ### riff
 
+![An engraved moth with eyes in its wings sits between Serendipity on the left and Idiosyncratic on the right. Follow the near miss that caught your eye. Build the piece around a quirk you usually hide. Which beautiful accident would you make twice?](assets/riff/serendipity-idiosyncratic-wide.webp)
+
 I kept asking models to make things “unique,” and the word gave them nothing to work with. Sometimes I wanted to see familiar material differently. Other times I wanted the model to leave me the part I was looking forward to making.
 
 Riff gives you [25 words and phrases](skills/riff/references/words.md) for those distinctions, each paired with a request specific enough to change the work. Take an essay you've rewritten a dozen times. **Negative space** asks what a reader could infer from the sentences on either side of a cut. A **palimpsest** lets the old wording show through the new one, like “I hoped” under “I knew.”
