@@ -1,5 +1,7 @@
 # Riff
 
+![An illustrated index of Riff’s 25 ways to rethink a project. The words are Serendipity, Idiosyncratic, Remarkable, Neologistic, Palimpsest, Exaptation, Ludic, Defamiliarization, Polyphony, Distinctive, Exploratory, Generative constraint, Aleatory, Counterfactual, Improvisation, Negative space, Open form, Unprecedented, Mixed initiative, Combinational, Productive ambiguity, Abduction, Direct manipulation, Transformational and Provocation. They form 300 possible pairs.](../../assets/riff/word-index.webp)
+
 Riff is a skill for brainstorming with AI. It turns “make it unique” into a specific change you can try on a rough draft.
 
 Asked for something “unique,” a model has nothing to work with. Riff replaces the adjective with one of 25 words borrowed from fields like computational creativity, literary theory, design and human-computer interaction, each translated into a specific creative move.
@@ -49,6 +51,14 @@ What if the section headings were the people you made things for? The model can 
 | Leave room for discovery | Serendipity, aleatory, abduction, productive ambiguity, provocation |
 
 [The vocabulary](references/words.md) gives each word a meaning, a request to make, and a sketch that applies it to the same brief, so you can compare the moves side by side. The requests are plain sentences you can paste into any chat, with or without the skill.
+
+Any two of the 25 can be put to the same material, which makes 300 possible pairings. Here are three.
+
+<p align="center">
+  <img src="../../assets/riff/serendipity-idiosyncratic.webp" width="32%" alt="A moth with human eyes on its wings sits between two ways to rethink a project. Serendipity asks you to follow the near miss that caught your eye. Idiosyncratic asks you to build the piece around a quirk you usually hide. At the bottom, Riff asks, “Which beautiful accident would you make twice?”">
+  <img src="../../assets/riff/exaptation-serendipity.webp" width="32%" alt="A gramophone blooms into a flower between two suggestions. Give a discarded detail a different job. Follow the near miss that caught your eye. A tiny experiment follows. “Run a finger along a torn ticket stub. Each nick lets a little music through.”">
+  <img src="../../assets/riff/remarkable-idiosyncratic.webp" width="32%" alt="A swallow carries a key between two ideas. Stage a moment worth retelling in one breath. Build the piece around a quirk you usually hide. The page ends with “Leave the best part out. What will people remember?”">
+</p>
 
 ## Try it
 
