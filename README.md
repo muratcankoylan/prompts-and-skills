@@ -21,18 +21,25 @@ The papers behind it are listed in [references/evidence.md](skills/persona-tensi
 
 ### riff
 
-I kept asking models to make things “unique.” Sometimes I wanted to see familiar material differently. Other times I wanted the model to leave me the part I was looking forward to making.
+I kept asking models to make things “unique,” and the word gave them nothing to work with. Sometimes I wanted to see familiar material differently. Other times I wanted the model to leave me the part I was looking forward to making.
 
-Riff gives you [25 words and phrases](skills/riff/references/words.md) for those distinctions. Take an essay you've rewritten a dozen times. **Negative space** asks what a reader could infer from the sentences on either side of a cut. A **palimpsest** lets the old wording show through the new one, like “I hoped” under “I knew.”
+Riff gives you [25 words and phrases](skills/riff/references/words.md) for those distinctions, each paired with a request specific enough to change the work. Take an essay you've rewritten a dozen times. **Negative space** asks what a reader could infer from the sentences on either side of a cut. A **palimpsest** lets the old wording show through the new one, like “I hoped” under “I knew.”
 
-Try this with Riff installed.
+In a session, Riff hands you a rough fragment to edit instead of a finished proposal, then builds on whatever you change. If you want the first move, ask for a constraint and write the idea yourself.
+
+Try either of these with Riff installed.
+
+```text
+I saved every draft of one essay. Show me two different things
+“unique” could mean for it and give me a rough cut I can change.
+```
 
 ```text
 I saved every draft of one essay. Use negative space to give me
 one constraint. I want to write the opening myself.
 ```
 
-You can also download [the wordbook](skills/riff/assets/wordbook.html) and open it locally in a browser. It works offline and lets you write, edit and compare prompts for any chat. The [research note](skills/riff/references/agency.md) explains why editing more tells us little on its own about enjoying the work.
+Riff is a prompting skill with no stages, scorecards or data collection. The [research note](skills/riff/references/agency.md) explains why editing more tells us little on its own about enjoying the work.
 
 ## Prompts
 
