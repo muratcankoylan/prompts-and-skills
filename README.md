@@ -45,7 +45,7 @@ Riff is a prompting skill with no stages, scorecards or data collection. The [re
 
 ## Prompts
 
-None published yet. They will go in `prompts/`, one file per prompt.
+[Claude security investigation on macOS](prompts/claude-macos-security-investigation.md) asks an agent to review Claude Desktop, Claude Code, and their integrations on your Mac. It separates what each component could access from what the evidence shows it read, stored, or sent. The review starts in read-only mode and requires your approval for active tests.
 
 ## Install
 
