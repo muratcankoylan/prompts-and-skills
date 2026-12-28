@@ -10,6 +10,7 @@ A skill is a folder with a `SKILL.md` file that an agent loads when a task match
 | --- | --- | --- |
 | [persona-tension-pairs](skills/persona-tension-pairs/SKILL.md) | Writes opposing traits into a persona prompt so that both hold, such as stubborn and open-minded. It turns each pair into a rule for when each side applies, plus test scenarios that check both sides. | Draft, not benchmarked |
 | [riff](skills/riff/SKILL.md) | Turns “make it unique” into a concrete change you can try on a rough draft. You can also take the first turn and ask for a constraint. | Draft, not benchmarked |
+| [rallying-rhetoric](skills/rallying-rhetoric/SKILL.md) | Writes speeches and calls to action that name the difficulty, build rhythm through repetition, and give each listener a part to play. | Draft, not benchmarked |
 
 ### persona-tension-pairs
 
@@ -43,9 +44,21 @@ one constraint. I want to write the opening myself.
 
 Riff is a prompting skill with no stages, scorecards or data collection. The [research note](skills/riff/references/agency.md) explains why editing more tells us little on its own about enjoying the work.
 
+### rallying-rhetoric
+
+Give it an audience, what they're up against, and what you want them to do next.
+
+```text
+The storm closed our library for six months. We reopen on Saturday.
+Write a one-minute speech asking neighbors to help us put 8,000 books
+back on the shelves before the doors open.
+```
+
 ## Prompts
 
 [Claude security investigation on macOS](prompts/claude-macos-security-investigation.md) asks an agent to review Claude Desktop, Claude Code, and their integrations on your Mac. It separates what each component could access from what the evidence shows it read, stored, or sent. The review starts in read-only mode and requires your approval for active tests.
+
+[Soulless Soul](prompts/soulless-soul.md) asks a creative collaborator to challenge your brief, call out clichés, and defend the details it loves. Open **Raw** on GitHub to copy the prompt with its tags intact.
 
 ## Install
 
@@ -61,6 +74,7 @@ Or clone the repository and copy the folders you want into your agent's skills d
 git clone https://github.com/muratcankoylan/prompts-and-skills.git
 cp -R prompts-and-skills/skills/persona-tension-pairs ~/.claude/skills/
 cp -R prompts-and-skills/skills/riff ~/.claude/skills/
+cp -R prompts-and-skills/skills/rallying-rhetoric ~/.claude/skills/
 ```
 
 | Agent | Personal skills | Project skills |
